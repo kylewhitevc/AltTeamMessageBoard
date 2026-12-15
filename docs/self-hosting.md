@@ -38,7 +38,7 @@ live, as [Storage](#storage-durable-object-sqlite-or-d1) says, and to make up a 
 `EMBER_SETUP_PASSWORD`, then Cloudflare's Workers Builds builds and deploys it, and again after
 every push to the copy. Connecting GitHub or GitLab to Cloudflare the
 first time leaves you on Cloudflare's page for deploying one of your own repositories, so click the
-button again afterwards. If your account already has a bucket named `ember`, the form picks it, so
+button again afterward. If your account already has a bucket named `ember`, the form picks it, so
 pick a new one there for this Ember's files, and choose Create new for the database if it picks one
 another Ember uses. The copy has all of Ember but its `.github` folder, so
 add the Update Ember workflow to it, as [Updating](#updating) says, for it to be offered Ember's

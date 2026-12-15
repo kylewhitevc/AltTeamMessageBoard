@@ -15,7 +15,7 @@ Fetch the relevant guide before configuring the selected Worker and deployment e
 ## Setup decisions
 
 - Confirm which account, Worker, and environment will emit telemetry, then deploy that configuration and generate representative traffic.
-- Decide log and trace sampling separately. Increasing sampling during an investigation changes volume and cost; restore the intended operational settings afterwards.
+- Decide log and trace sampling separately. Increasing sampling during an investigation changes volume and cost; restore the intended operational settings afterward.
 - For Tail Workers, configure the consumer relationship on the producer Worker; use the guide for deployment order and the handler contract.
 - Choose whether to persist data in Cloudflare as well as exporting it. Verify destination names, supported signal types, and credentials using the export guides above.
 - Use stable structured fields and redact secrets and unnecessary personal data before emission. Configure development and production collection intentionally.

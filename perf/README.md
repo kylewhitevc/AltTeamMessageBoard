@@ -53,7 +53,7 @@ and talk to rooms over real WebSockets, sending the same frames as the web app.
 | Scenario | What happens | What it shows |
 | --- | --- | --- |
 | `latency` | Two members, one posting 20 messages a second | The floor: one write and broadcast with nothing else going on |
-| `throughput` | Four members posting as fast as acknowledgements come back, 8 in flight each | The most one room, which is one Durable Object, can write per second |
+| `throughput` | Four members posting as fast as acknowledgments come back, 8 in flight each | The most one room, which is one Durable Object, can write per second |
 | `fanout` | One member posting 10 a second into rooms of 10, 100, 250 and 500 | What each extra member costs a broadcast, and when the last one gets it |
 | `connections` | One room grown in steps from 100 to 1,000 members until p95 time-to-welcome passes 2 s | How many sockets one room holds well, and the presence traffic each join causes |
 | `tabs` | Tabs opened as the web app opens them, in steps from 250 to 1,000, each someone else with a room's socket, the workspace socket, the sidebar and the people directory; then every tab reconnecting as after a deploy, its room socket naming the latest change it heard of | How many tabs the Workspace, one Durable Object that every tab's sockets, sidebar and directory ask, holds well, and how long a deploy's reconnects take |

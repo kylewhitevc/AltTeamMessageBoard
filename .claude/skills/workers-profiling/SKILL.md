@@ -28,11 +28,11 @@ The profiling API will return a pprof file which you can analyze directly, or us
 
 ## Inspect the evidence
 
-- Read the pprof file and analyse it for hotspots
+- Read the pprof file and analyze it for hotspots
 - Map hotspots to functions and source locations when evidence supports it; report missing symbols or source mappings.
 - If filenames and function names are pointing at the generated JavaScript, consider suggesting to the user to enable source maps and re-do the profiling.
 
-## Optimise
+## Optimize
 
 Propose the smallest code change supported by the capture which resolves the issues identified.
 
